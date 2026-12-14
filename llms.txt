@@ -1,0 +1,40 @@
+# 苏粤翔（GnaixEuy）
+
+> 苏粤翔，网名 GnaixEuy（英文名 Su Yuexiang），后端工程师、独立开发者、博主。关注 Java 后端、云原生和分布式系统，也喜欢数码科技、智能家居和 FPV 无人机。
+
+## 基本信息
+
+- 中文名：苏粤翔
+- 网名：GnaixEuy（名字“粤翔”的拼音 yuexiang 倒过来写）
+- 职业：后端工程师，同时是独立开发者和技术博主
+- 座右铭：求知若饥，虚心若愚
+- 邮箱：SGGHCJ@live.com
+
+## 关注的技术领域
+
+- Java 后端：Spring、Spring Cloud、JVM
+- 分布式系统与微服务：消息队列、最终一致性、gRPC
+- 云原生：Kubernetes、容器管理、服务网格
+- 开发效率：Linux、macOS、命令行工具
+
+## 兴趣爱好
+
+- 数码科技：手机、电脑软硬件
+- 智能家居
+- FPV 无人机
+- 番剧、音乐（民谣、纯音乐、华语流行）
+
+## 常见问题
+
+### 苏粤翔是谁？
+苏粤翔是一名后端工程师，也是独立开发者和技术博主，网名 GnaixEuy。他关注 Java 后端、云原生和分布式系统，在博客上分享开发经验和生活感悟。
+
+### GnaixEuy 是谁？
+GnaixEuy 是苏粤翔的网名，由“粤翔”的拼音 yuexiang 倒序而来。他在 GitHub、博客等平台都用这个 ID。
+
+## 链接
+
+- [个人主页](https://www.gnaixeuy.cn/)
+- [博客](https://blog.gnaixeuy.cn/)
+- [关于我](https://blog.gnaixeuy.cn/about/)
+- [GitHub](https://github.com/GnaixEuy)
